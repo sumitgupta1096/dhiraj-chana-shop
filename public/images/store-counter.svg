@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FFF8F0"/>
+  <!-- Counter -->
+  <rect x="100" y="350" width="600" height="120" fill="#E8C5A0" rx="4"/>
+  <rect x="120" y="360" width="560" height="100" fill="#D4A885" rx="3"/>
+  <!-- Jars on counter -->
+  <g fill="#F5E6D3">
+    <ellipse cx="180" cy="340" rx="30" ry="40"/>
+    <ellipse cx="250" cy="340" rx="30" ry="40"/>
+    <ellipse cx="320" cy="340" rx="30" ry="40"/>
+    <ellipse cx="390" cy="340" rx="30" ry="40"/>
+    <ellipse cx="460" cy="340" rx="30" ry="40"/>
+    <ellipse cx="530" cy="340" rx="30" ry="40"/>
+    <ellipse cx="600" cy="340" rx="30" ry="40"/>
+  </g>
+  <!-- Jar lids -->
+  <g fill="#F25C19">
+    <ellipse cx="180" cy="310" rx="30" ry="8"/>
+    <ellipse cx="250" cy="310" rx="30" ry="8"/>
+    <ellipse cx="320" cy="310" rx="30" ry="8"/>
+    <ellipse cx="390" cy="310" rx="30" ry="8"/>
+    <ellipse cx="460" cy="310" rx="30" ry="8"/>
+    <ellipse cx="530" cy="310" rx="30" ry="8"/>
+    <ellipse cx="600" cy="310" rx="30" ry="8"/>
+  </g>
+  <!-- Scale -->
+  <rect x="650" y="280" width="60" height="80" fill="#8B7355" rx="3"/>
+  <circle cx="680" cy="300" r="25" fill="#FFF" stroke="#8B7355" stroke-width="2"/>
+  <line x1="680" y1="300" x2="700" y2="280" stroke="#F25C19" stroke-width="3" stroke-linecap="round"/>
+  <!-- Shelves behind -->
+  <rect x="50" y="80" width="700" height="40" fill="#C4A080" rx="2"/>
+  <rect x="50" y="140" width="700" height="40" fill="#C4A080" rx="2"/>
+  <rect x="50" y="200" width="700" height="40" fill="#C4A080" rx="2"/>
+  <!-- Bags on shelves -->
+  <g fill="#F25C19" opacity="0.3">
+    <rect x="80" y="60" width="50" height="70" rx="3"/>
+    <rect x="150" y="60" width="50" height="70" rx="3"/>
+    <rect x="220" y="60" width="50" height="70" rx="3"/>
+    <rect x="80" y="120" width="50" height="70" rx="3"/>
+    <rect x="150" y="120" width="50" height="70" rx="3"/>
+    <rect x="220" y="120" width="50" height="70" rx="3"/>
+  </g>
+  <text x="400" y="550" font-family="system-ui, sans-serif" font-size="18" fill="#F25C19" text-anchor="middle" font-weight="600">Dhiraj Chana Shop Counter</text>
+</svg>

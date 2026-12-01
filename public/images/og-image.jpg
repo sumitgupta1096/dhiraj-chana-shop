@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#F5F5F5"/>
+  <text x="200" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#999" text-anchor="middle" dominant-baseline="middle">Dhiraj Chana Shop</text>
+  <text x="200" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#BBB" text-anchor="middle" dominant-baseline="middle">Product Image</text>
+  <circle cx="200" cy="280" r="30" fill="none" stroke="#DDD" stroke-width="2"/>
+  <path d="M185 280 L200 295 L215 265" fill="none" stroke="#DDD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
